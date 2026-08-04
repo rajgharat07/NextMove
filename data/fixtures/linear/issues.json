@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BUG-123",
+    "title": "Checkout race on payment webhook retries",
+    "description": "Globex production checkout fails when payment provider retries webhooks within 2s. Assignee: Priya Sharma. Blocks Globex expansion. Related Slack #incidents thread and Gmail escalation from ops@globex.com.\n\nAcceptance: idempotent webhook handler + feature flag payments.v2_webhook.",
+    "assignee": "Priya Sharma",
+    "reporter": "Marcus Wei",
+    "status": "In Progress",
+    "project": "Payments Reliability",
+    "priority": "urgent",
+    "due_date": "2026-08-01",
+    "updated_at": "2026-07-31T09:00:00Z",
+    "entities": ["Priya Sharma", "Marcus Wei", "Globex", "BUG-123", "checkout", "payments.v2_webhook"],
+    "labels": ["incident", "customer-blocking", "P0"]
+  },
+  {
+    "id": "BUG-118",
+    "title": "Dark mode contrast on settings page",
+    "description": "Minor UI polish. Not customer blocking.",
+    "assignee": "Dev Rel",
+    "reporter": "Alex Chen",
+    "status": "Todo",
+    "project": "Design System",
+    "priority": "low",
+    "due_date": "2026-08-15",
+    "updated_at": "2026-07-20T12:00:00Z",
+    "entities": ["Alex Chen"],
+    "labels": ["ui"]
+  },
+  {
+    "id": "ENG-440",
+    "title": "Add OpenTelemetry spans to checkout",
+    "description": "Useful after BUG-123 ships. Priya suggested this as follow-up.",
+    "assignee": "Sam Okonkwo",
+    "reporter": "Priya Sharma",
+    "status": "Backlog",
+    "project": "Payments Reliability",
+    "priority": "medium",
+    "due_date": "2026-08-20",
+    "updated_at": "2026-07-28T10:00:00Z",
+    "entities": ["Sam Okonkwo", "Priya Sharma", "BUG-123", "checkout"],
+    "labels": ["observability"]
+  },
+  {
+    "id": "BUG-99",
+    "title": "Intermittent 500 on /health (resolved)",
+    "description": "Old incident. Resolved 2026-06-01. Knowledge-update test: should NOT outrank BUG-123.",
+    "assignee": "Marcus Wei",
+    "reporter": "Marcus Wei",
+    "status": "Done",
+    "project": "Platform",
+    "priority": "medium",
+    "due_date": "2026-06-01",
+    "updated_at": "2026-06-01T18:00:00Z",
+    "entities": ["Marcus Wei"],
+    "labels": ["resolved"]
+  }
+]

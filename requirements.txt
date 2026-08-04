@@ -1,0 +1,7 @@
+hydradb-sdk>=0.2.0
+httpx>=0.27.0
+python-dotenv>=1.0.1
+pyyaml>=6.0.1
+rich>=13.7.0
+typer>=0.12.0
+reportlab>=4.1.0

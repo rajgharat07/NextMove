@@ -1,0 +1,54 @@
+[
+  {
+    "id": "attio-company-globex",
+    "record_type": "company",
+    "title": "Company: Globex",
+    "body": "Globex Inc. Enterprise customer. Domain globex.com. Primary contact: Jordan Lee (ops@globex.com). AE owner: Riley Park. Notes: Checkout reliability is a hard gate for expansion. Linked engineering ticket BUG-123. Contact at Acme: Priya Sharma.",
+    "timestamp": "2026-07-15T10:00:00Z",
+    "owner": "Riley Park",
+    "entities": ["Globex", "Jordan Lee", "Riley Park", "Priya Sharma", "BUG-123"],
+    "priority": "high",
+    "company": "Globex",
+    "deal_value_usd": null,
+    "stage": null
+  },
+  {
+    "id": "attio-deal-globex-50k",
+    "record_type": "deal",
+    "title": "Deal: Globex Expansion — $50,000",
+    "body": "Open deal with Globex for $50,000 ARR expansion. Stage: Negotiation. Blocker: production checkout failure tracked as BUG-123. AE: Riley Park. Technical contact on Acme side: Priya Sharma. Risk: deal slips if BUG-123 misses 2026-08-01 due date.",
+    "timestamp": "2026-07-28T16:30:00Z",
+    "owner": "Riley Park",
+    "entities": ["Globex", "Riley Park", "Priya Sharma", "BUG-123", "$50k"],
+    "priority": "urgent",
+    "company": "Globex",
+    "deal_value_usd": 50000,
+    "stage": "Negotiation"
+  },
+  {
+    "id": "attio-person-priya",
+    "record_type": "person",
+    "title": "Person: Priya Sharma (Acme)",
+    "body": "Priya Sharma — Staff Engineer, Payments. Email priya.sharma@acme.dev. Owns BUG-123. Frequently mentioned in Slack #incidents and Gmail threads with Globex.",
+    "timestamp": "2026-07-10T09:00:00Z",
+    "owner": "crm",
+    "entities": ["Priya Sharma", "Acme", "BUG-123", "Globex"],
+    "priority": "medium",
+    "company": "Acme",
+    "deal_value_usd": null,
+    "stage": null
+  },
+  {
+    "id": "attio-person-jordan",
+    "record_type": "person",
+    "title": "Person: Jordan Lee (Globex)",
+    "body": "Jordan Lee — Ops at Globex. Email ops@globex.com. Filed the Gmail escalation about checkout / BUG-123.",
+    "timestamp": "2026-07-12T09:00:00Z",
+    "owner": "Riley Park",
+    "entities": ["Jordan Lee", "Globex", "BUG-123"],
+    "priority": "medium",
+    "company": "Globex",
+    "deal_value_usd": null,
+    "stage": null
+  }
+]

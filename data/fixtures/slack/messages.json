@@ -1,0 +1,74 @@
+[
+  {
+    "id": "slack-001",
+    "channel": "incidents",
+    "thread_ts": "1722340800.000100",
+    "thread_topic": "BUG-123 checkout race",
+    "user": "Priya Sharma",
+    "text": "Taking BUG-123. Globex checkout is failing on webhook retries. I need the feature flag `payments.v2_webhook` flipped in staging before I can ship the fix.",
+    "timestamp": "2026-07-29T10:00:00Z",
+    "entities": ["Priya Sharma", "BUG-123", "Globex", "payments.v2_webhook"],
+    "priority": "urgent",
+    "reply_count": 4
+  },
+  {
+    "id": "slack-002",
+    "channel": "incidents",
+    "thread_ts": "1722340800.000100",
+    "thread_topic": "BUG-123 checkout race",
+    "user": "Marcus Wei",
+    "text": "Flag owner is platform. CC @sam. I can flip it after lunch if Priya confirms the patch.",
+    "timestamp": "2026-07-29T10:22:00Z",
+    "entities": ["Marcus Wei", "Priya Sharma", "BUG-123", "payments.v2_webhook"],
+    "priority": "high",
+    "reply_count": 4
+  },
+  {
+    "id": "slack-003",
+    "channel": "incidents",
+    "thread_ts": "1722340800.000100",
+    "thread_topic": "BUG-123 checkout race",
+    "user": "Priya Sharma",
+    "text": "Patch is ready in PR #884. Still blocked on the flag. Globex emailed again — this is the top priority. If we miss tomorrow's due date the $50k deal slips.",
+    "timestamp": "2026-07-31T09:30:00Z",
+    "entities": ["Priya Sharma", "BUG-123", "Globex", "PR #884", "$50k"],
+    "priority": "urgent",
+    "reply_count": 4
+  },
+  {
+    "id": "slack-004",
+    "channel": "incidents",
+    "thread_ts": "1722340800.000100",
+    "thread_topic": "BUG-123 checkout race",
+    "user": "Sam Okonkwo",
+    "text": "Flag flipped in staging. Prod flip scheduled 2026-08-01 16:00 UTC after Priya's soak test.",
+    "timestamp": "2026-07-31T15:10:00Z",
+    "entities": ["Sam Okonkwo", "Priya Sharma", "BUG-123", "payments.v2_webhook"],
+    "priority": "high",
+    "reply_count": 4
+  },
+  {
+    "id": "slack-005",
+    "channel": "general",
+    "thread_ts": null,
+    "thread_topic": "coffee",
+    "user": "Dev Rel",
+    "text": "Office coffee machine is broken again ☕",
+    "timestamp": "2026-07-30T16:00:00Z",
+    "entities": [],
+    "priority": "low",
+    "reply_count": 0
+  },
+  {
+    "id": "slack-006",
+    "channel": "sales",
+    "thread_ts": "1722500000.000200",
+    "thread_topic": "Globex expansion",
+    "user": "Riley Park",
+    "text": "Attio shows Globex deal at Negotiation / $50k. They told me checkout must be fixed before legal signs. Syncing with Priya on BUG-123.",
+    "timestamp": "2026-07-30T18:45:00Z",
+    "entities": ["Riley Park", "Globex", "Priya Sharma", "BUG-123", "$50k", "Attio"],
+    "priority": "high",
+    "reply_count": 1
+  }
+]

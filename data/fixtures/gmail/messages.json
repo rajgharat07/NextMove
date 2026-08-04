@@ -1,0 +1,62 @@
+[
+  {
+    "id": "gmail-001",
+    "thread_id": "thread-globex-escalation",
+    "from": "ops@globex.com",
+    "to": "support@acme.dev",
+    "subject": "URGENT: Checkout failing for Globex production — BUG-123?",
+    "body": "Hi Acme team,\n\nOur checkout flow has been failing since Monday. Customers cannot complete payment. We believe this maps to your ticket BUG-123.\n\nThis is blocking our Q3 launch. Please escalate.\n\n— Globex Ops (Jordan Lee)",
+    "timestamp": "2026-07-29T09:15:00Z",
+    "entities": ["Globex", "BUG-123", "Jordan Lee", "checkout", "Priya Sharma"],
+    "priority": "urgent",
+    "labels": ["inbox", "customer-escalation"]
+  },
+  {
+    "id": "gmail-002",
+    "thread_id": "thread-globex-escalation",
+    "from": "priya.sharma@acme.dev",
+    "to": "ops@globex.com",
+    "subject": "Re: URGENT: Checkout failing for Globex production — BUG-123?",
+    "body": "Jordan — acknowledging. I'm the assignee on BUG-123. Root cause looks like a race in the payment webhook. Fix is in review; ETA tomorrow EOD if Slack thread unblocks the feature flag.\n\n— Priya Sharma",
+    "timestamp": "2026-07-29T11:40:00Z",
+    "entities": ["Priya Sharma", "Globex", "BUG-123", "Jordan Lee", "payment webhook"],
+    "priority": "urgent",
+    "labels": ["sent", "customer-escalation"]
+  },
+  {
+    "id": "gmail-003",
+    "thread_id": "thread-globex-escalation",
+    "from": "ops@globex.com",
+    "to": "priya.sharma@acme.dev",
+    "subject": "Re: URGENT: Checkout failing for Globex production — BUG-123?",
+    "body": "Second ping — still broken on our side as of this morning. Our AE said the $50k expansion deal is on hold until checkout is green.\n\nPlease prioritize.\n\n— Jordan Lee, Globex",
+    "timestamp": "2026-07-31T08:05:00Z",
+    "entities": ["Globex", "BUG-123", "Jordan Lee", "Priya Sharma", "$50k"],
+    "priority": "urgent",
+    "labels": ["inbox", "customer-escalation"]
+  },
+  {
+    "id": "gmail-004",
+    "thread_id": "thread-internal-roadmap",
+    "from": "ceo@acme.dev",
+    "to": "eng@acme.dev",
+    "subject": "FYI: bilingual note from LatAm partner",
+    "body": "Equipo — el partner en México preguntó sobre el estado de BUG-123 y el deal de Globex. Necesitamos una respuesta clara hoy.\n\n(Translation: Mexico partner asked about BUG-123 status and the Globex deal. Need a clear answer today.)\n\n— Alex Chen",
+    "timestamp": "2026-07-31T14:20:00Z",
+    "entities": ["BUG-123", "Globex", "Alex Chen", "México"],
+    "priority": "high",
+    "labels": ["inbox"]
+  },
+  {
+    "id": "gmail-005",
+    "thread_id": "thread-noise",
+    "from": "newsletter@devtools.io",
+    "to": "eng@acme.dev",
+    "subject": "Weekly digests: Rust, Postgres, vibe coding",
+    "body": "Unrelated newsletter. Should not win prioritization.",
+    "timestamp": "2026-07-30T12:00:00Z",
+    "entities": [],
+    "priority": "low",
+    "labels": ["promotions"]
+  }
+]

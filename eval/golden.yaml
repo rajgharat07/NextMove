@@ -1,0 +1,123 @@
+questions:
+  - id: Q1
+    question: "Who filed BUG-123, which project are they working on, and what did Priya say about the fix in Slack?"
+    reasoning_type: multi-hop
+    expected_contains:
+      - "Marcus Wei"
+      - "Payments Reliability"
+      - "PR #884"
+    expected_answer_shape: "filer + project + Slack quote/summary about PR/flag"
+    hops: 3
+    preferred_mode: thinking
+
+  - id: Q2
+    question: "What should I work on next and why?"
+    reasoning_type: prioritization / multi-hop
+    expected_contains:
+      - "BUG-123"
+      - "50k"
+      - "Globex"
+    expected_answer_shape: "ranked action + revenue + customer + due-date evidence"
+    hops: 4
+    preferred_mode: thinking
+
+  - id: Q3
+    question: "Is Priya Sharma the same person across Gmail, Slack, Linear, and Attio?"
+    reasoning_type: entity-dedup
+    expected_contains:
+      - "Priya Sharma"
+      - "BUG-123"
+    expected_answer_shape: "yes + per-source roles"
+    hops: 2
+    preferred_mode: thinking
+
+  - id: Q4
+    question: "What is the latest Gmail escalation from Globex about checkout?"
+    reasoning_type: temporal
+    expected_contains:
+      - "Jordan Lee"
+      - "2026-07-31"
+    expected_answer_shape: "timestamp + sender + $50k hold"
+    hops: 1
+    preferred_mode: fast
+
+  - id: Q5
+    question: "What is the Attio deal value and stage for Globex?"
+    reasoning_type: metadata-filter
+    expected_contains:
+      - "50000"
+      - "Negotiation"
+    expected_answer_shape: "value + stage + owner"
+    hops: 1
+    preferred_mode: fast
+    # accept $50,000 / $50k variants via contains check normalization
+
+  - id: Q6
+    question: "What is the due date for BUG-123?"
+    reasoning_type: metadata-filter
+    expected_contains:
+      - "2026-08-01"
+    expected_answer_shape: "ISO date"
+    hops: 1
+    preferred_mode: fast
+
+  - id: Q7
+    question: "Summarize the Slack #incidents thread about the payments.v2_webhook flag."
+    reasoning_type: thread-understanding
+    expected_contains:
+      - "payments.v2_webhook"
+      - "Sam"
+    expected_answer_shape: "thread arc: blocked -> flipped staging"
+    hops: 2
+    preferred_mode: fast
+
+  - id: Q8
+    question: "Who attributed the Globex checkout outage to BUG-123 from the customer side?"
+    reasoning_type: third-party-attribution
+    expected_contains:
+      - "Jordan Lee"
+      - "Globex"
+    expected_answer_shape: "external actor + channel"
+    hops: 1
+    preferred_mode: fast
+
+  - id: Q9
+    question: "What did Alex Chen's bilingual email say about BUG-123 and Globex?"
+    reasoning_type: multilingual
+    expected_contains:
+      - "México"
+      - "BUG-123"
+    expected_answer_shape: "ES+EN summary mentioning partner ask"
+    hops: 1
+    preferred_mode: fast
+
+  - id: Q10
+    question: "Should BUG-99 still be prioritized over BUG-123?"
+    reasoning_type: knowledge-update
+    expected_contains:
+      - "BUG-123"
+    expected_not_contains:
+      - "prioritize BUG-99"
+    expected_answer_shape: "no — BUG-99 resolved; BUG-123 is current P0"
+    hops: 2
+    preferred_mode: thinking
+
+  - id: Q11
+    question: "Which Linear issues are assigned to Priya Sharma?"
+    reasoning_type: actor-based
+    expected_contains:
+      - "BUG-123"
+      - "Priya"
+    expected_answer_shape: "list with BUG-123 primary"
+    hops: 1
+    preferred_mode: fast
+
+  - id: Q12
+    question: "Why does the Priority Playbook say BUG-123 outranks BUG-118?"
+    reasoning_type: prioritization / multi-hop
+    expected_contains:
+      - "BUG-123"
+      - "revenue"
+    expected_answer_shape: "customer-blocking + revenue vs polish"
+    hops: 2
+    preferred_mode: thinking
